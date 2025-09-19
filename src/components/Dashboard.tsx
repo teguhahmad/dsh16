@@ -420,9 +420,6 @@ const Dashboard: React.FC<DashboardProps> = ({ accounts, salesData, dateFilter, 
                     <button className="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors text-sm font-medium">
                       View All Priority Accounts
                     </button>
-                    <button className="bg-white text-orange-700 border border-orange-300 px-4 py-2 rounded-lg hover:bg-orange-50 transition-colors text-sm font-medium">
-                      Mark as Processed
-                    </button>
                   </div>
                 </div>
               </div>
